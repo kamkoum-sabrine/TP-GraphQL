@@ -1,0 +1,8 @@
+com\example\BookDetails\BookDetailsApplication.class
+com\example\BookDetails\model\Author.class
+com\example\BookDetails\service\AuthorService.class
+com\example\BookDetails\controller\BookController.class
+com\example\BookDetails\service\CategoryService.class
+com\example\BookDetails\model\Book.class
+com\example\BookDetails\model\Category.class
+com\example\BookDetails\service\BookService.class

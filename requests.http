@@ -1,0 +1,36 @@
+### GET request to example server
+GET https://examples.http-client.intellij.net/get
+    ?generated-in=IntelliJ IDEA
+
+### Test 1: Récupérer un livre
+POST http://localhost:8081/graphql
+Content-Type: application/json
+
+{
+  "query": "query { bookById(id: \"book-1\") { id name pageCount author { firstName } } }"
+}
+
+### Test 2: Récupérer un auteur
+POST http://localhost:8081/graphql
+Content-Type: application/json
+
+{
+  "query": "query { authorById(id: \"author-1\") { id firstName lastName } }"
+}
+
+### Test 3: Ajouter un livre
+POST http://localhost:8081/graphql
+Content-Type: application/json
+
+{
+  "query": "mutation { addBook(id: \"test-intellij\", name: \"Test IntelliJ\", pageCount: 150, authorId: \"author-1\", categoryId: \"cat-1\") { id name } }"
+}
+
+### Test 4: Ajouter un auteur
+POST http://localhost:8081/graphql
+Content-Type: application/json
+
+{
+  "query": "mutation { addAuthor(id: \"auth-intellij\", firstName: \"IntelliJ\", lastName: \"User\") { id firstName } }"
+}
+###
